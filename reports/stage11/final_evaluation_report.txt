@@ -1,0 +1,17 @@
+STAGE 11 — FROZEN HELD-OUT TEST EVALUATION
+Protocol SHA256: c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea
+Test rows: 230,849
+Test groups: 2,461
+Pathogenic prevalence: 0.125874
+Largest group fraction: 0.021196
+Primary AP difference (joint hybrid − joint CNN): +0.001727 [+0.000067, +0.003481]
+Interval excludes zero in positive direction
+Primary comparison prespecified; other comparisons exploratory.
+Bootstrap diagnostics: {'groups': 2461, 'largest_group_fraction': 0.021195673362241117, 'skipped_draws': 0, 'positive_groups': 759, 'negative_groups': 2452}
+Interpret interval cautiously if there are few independent groups or a dominant group.
+Intervals conditional on trained models; do not capture training seed variation.
+Development validation was reused in prior stages; no independent development estimate claimed.
+Stage 7 uses full training split; later models use matched pool.
+Clinical calibration is not established.
+No test-based tuning performed.
+FINAL STATUS: PASS

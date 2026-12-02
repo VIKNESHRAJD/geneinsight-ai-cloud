@@ -1,0 +1,6 @@
+{
+  "windows_sha256": "209da818d39b1de157ada760839aa37fa690e014bd596a45495305d37bc6f9ad",
+  "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea",
+  "count": 20,
+  "source": "approved public ClinVar validation examples; verified local GRCh38 windows"
+}

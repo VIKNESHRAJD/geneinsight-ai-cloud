@@ -1,0 +1,622 @@
+[
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr19",
+        "position": 36067415,
+        "reference": "G",
+        "alternate": "C"
+      },
+      "reference_sequence": "GTAGTGGCCTCCAACAAGGTATCTTGTAGAGTCATTGCCCTCTCCTTCTCAGAGGACAGCAGCTATTTTGTCACTGTTGGGAACCGCCATGTGAGGTTCTGGTTCTTGGAAGTCTCCACTGAGACAAAGGTGAGTTTCTGTCCCTGCCCCTTTAGCCAGGCCCTGAGGGAGTCACCATCGGTGGCAGCATGGTCTCCTGTT",
+      "alternate_sequence": "GTAGTGGCCTCCAACAAGGTATCTTGTAGAGTCATTGCCCTCTCCTTCTCAGAGGACAGCAGCTATTTTGTCACTGTTGGGAACCGCCATGTGAGGTTCTCGTTCTTGGAAGTCTCCACTGAGACAAAGGTGAGTTTCTGTCCCTGCCCCTTTAGCCAGGCCCTGAGGGAGTCACCATCGGTGGCAGCATGGTCTCCTGTT"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.594605565071106,
+        "calibrated_score": 0.24498483557531794,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.594605565071106,
+        "calibrated_score": 0.24498483557531794,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr19",
+        "position": 36083099,
+        "reference": "C",
+        "alternate": "T"
+      },
+      "reference_sequence": "GGGACACGATTTCAGAGGTGCTTCTGAGCTGCTCGTGCTGACCTCAGCCCTGTCCTTCCTGCAGACCCTGCTGAAGGTCGTGTACGTGGAGAATGACATCCAGCACCTGCAGGACATGTCACACTTCCCAGACCGGGGGAGCGAGAATGGGACACCCATGGACGTGAAAGCCGGGGTGCGGGTCATGCAGGTCAGTCCTGA",
+      "alternate_sequence": "GGGACACGATTTCAGAGGTGCTTCTGAGCTGCTCGTGCTGACCTCAGCCCTGTCCTTCCTGCAGACCCTGCTGAAGGTCGTGTACGTGGAGAATGACATCTAGCACCTGCAGGACATGTCACACTTCCCAGACCGGGGGAGCGAGAATGGGACACCCATGGACGTGAAAGCCGGGGTGCGGGTCATGCAGGTCAGTCCTGA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.6534903049468994,
+        "calibrated_score": 0.28998110692257745,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.6534903049468994,
+        "calibrated_score": 0.28998110692257745,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr22",
+        "position": 40924482,
+        "reference": "G",
+        "alternate": "T"
+      },
+      "reference_sequence": "TCATCATGTTGGCCACTACCTCGGGATGGATGTCCATGACACTCCAGACATGCCCCGTTCCCTCCCTCTGCAGCCTGGGATGGTAATCACAATTGAGCCCGGTAAGGAGAGGTGTTACAATAGTAGTATGAGGTAAATGTTTGTTTGTTTGTTTGTTTTTGAGATGGAGTTTTGCTCTTTCGCCCAGGCTGGAGTGAAGTG",
+      "alternate_sequence": "TCATCATGTTGGCCACTACCTCGGGATGGATGTCCATGACACTCCAGACATGCCCCGTTCCCTCCCTCTGCAGCCTGGGATGGTAATCACAATTGAGCCCTGTAAGGAGAGGTGTTACAATAGTAGTATGAGGTAAATGTTTGTTTGTTTGTTTGTTTTTGAGATGGAGTTTTGCTCTTTCGCCCAGGCTGGAGTGAAGTG"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.444047212600708,
+        "calibrated_score": 0.15685730753234267,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.444047212600708,
+        "calibrated_score": 0.15685730753234267,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr10",
+        "position": 98482733,
+        "reference": "G",
+        "alternate": "A"
+      },
+      "reference_sequence": "TACTTGGACTTTAGGCCCTCCTGCCCATAGGGCTGCAGCAGGTACTGGTGAACCAGCTTGTCTCTGAGAGTCCCAGCCAGCTTGATTTTCTTTCTTGATCGATGCAAGTTGATGATAAAAAGTGTAATGGACCCACGAACGTAGTTGTGGCTGAGATCCAGAGAAAGAGAGAAGTGAAAGATGGAAACAAAGTGGTCAGTT",
+      "alternate_sequence": "TACTTGGACTTTAGGCCCTCCTGCCCATAGGGCTGCAGCAGGTACTGGTGAACCAGCTTGTCTCTGAGAGTCCCAGCCAGCTTGATTTTCTTTCTTGATCAATGCAAGTTGATGATAAAAAGTGTAATGGACCCACGAACGTAGTTGTGGCTGAGATCCAGAGAAAGAGAGAAGTGAAAGATGGAAACAAAGTGGTCAGTT"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.7557132244110107,
+        "calibrated_score": 0.3911372523796963,
+        "classification": "Pathogenic",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.7557132244110107,
+        "calibrated_score": 0.3911372523796963,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr10",
+        "position": 98490103,
+        "reference": "G",
+        "alternate": "A"
+      },
+      "reference_sequence": "GGTGGGAGCCCCTCAGGTGGCCTTTCTGCCATCTTTCTGAGGACTTACTTGTGGTGGTTTGTGCAGTGAGCATAAATCCTTAGTTTGTCCCGGATCACTCGGCCAGGCCGTGGCTTCCGCTGGAGCCCAGCCACATGCACAGCCAAGACTTTGGGGCCGATCAGGCGCTTGTAGAGGAGAGAGAGCCAGTAGTCCTGAGGA",
+      "alternate_sequence": "GGTGGGAGCCCCTCAGGTGGCCTTTCTGCCATCTTTCTGAGGACTTACTTGTGGTGGTTTGTGCAGTGAGCATAAATCCTTAGTTTGTCCCGGATCACTCAGCCAGGCCGTGGCTTCCGCTGGAGCCCAGCCACATGCACAGCCAAGACTTTGGGGCCGATCAGGCGCTTGTAGAGGAGAGAGAGCCAGTAGTCCTGAGGA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.7802999019622803,
+        "calibrated_score": 0.42161500479200015,
+        "classification": "Pathogenic",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.7802999019622803,
+        "calibrated_score": 0.42161500479200015,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr10",
+        "position": 99144391,
+        "reference": "G",
+        "alternate": "A"
+      },
+      "reference_sequence": "AGATGCATCTGAGCTGCCTTCTCCCTTTGGAGCTCCAGCATAACATCAGGGTGCTGGGCAATCTTGCAGCCTTTCTGTTTATCTAAGGCAACATCACTTCGAACAATGTCTACAAAAAGAAAGAAAGAAGGCAGGCAGCAAAAACTAAAACAAAACAAAAAATAATACATCATCAAAGTCTTGTTTCACCCAAAATGACAG",
+      "alternate_sequence": "AGATGCATCTGAGCTGCCTTCTCCCTTTGGAGCTCCAGCATAACATCAGGGTGCTGGGCAATCTTGCAGCCTTTCTGTTTATCTAAGGCAACATCACTTCAAACAATGTCTACAAAAAGAAAGAAAGAAGGCAGGCAGCAAAAACTAAAACAAAACAAAAAATAATACATCATCAAAGTCTTGTTTCACCCAAAATGACAG"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.8682501316070557,
+        "calibrated_score": 0.562078373245731,
+        "classification": "Pathogenic",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.8682501316070557,
+        "calibrated_score": 0.562078373245731,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr8",
+        "position": 18061724,
+        "reference": "G",
+        "alternate": "T"
+      },
+      "reference_sequence": "GTCCAGCCTTCCTCATAAAAAAGCTCTGAGATTCCCATTTCACTTGAGAATGCTCTACTTACCCAGATAACCACCATTTATACTGAAACGTTCATTCAGTGTAAGACTGAACAGTCCCTGAGAAAAAGACAAAGCAACGAAGTCAGAAACATCAACCATGCGCTTTAAGGCCCTGTCGCTCACTGTACTTCAGAGTGGGAT",
+      "alternate_sequence": "GTCCAGCCTTCCTCATAAAAAAGCTCTGAGATTCCCATTTCACTTGAGAATGCTCTACTTACCCAGATAACCACCATTTATACTGAAACGTTCATTCAGTTTAAGACTGAACAGTCCCTGAGAAAAAGACAAAGCAACGAAGTCAGAAACATCAACCATGCGCTTTAAGGCCCTGTCGCTCACTGTACTTCAGAGTGGGAT"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.794490396976471,
+        "calibrated_score": 0.4406453896097416,
+        "classification": "Pathogenic",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.794490396976471,
+        "calibrated_score": 0.4406453896097416,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr8",
+        "position": 18064501,
+        "reference": "T",
+        "alternate": "A"
+      },
+      "reference_sequence": "AGATTTTTCTTTATGTAGTGCTTCATGCTGCCCACCCTCCCTCAGCGCACAATTACCTTTTTTGTCTTCTGCTACTATTGAAGTACAAATGGTAAATAATTCATAAAAAATATTGAATGAAATAATCTCTCCTATGAGAAAAGAAAATTTTGTGTTAATATACAGAACCATGACAATGGGAGAAAAATTTGTTTTAAGAAA",
+      "alternate_sequence": "AGATTTTTCTTTATGTAGTGCTTCATGCTGCCCACCCTCCCTCAGCGCACAATTACCTTTTTTGTCTTCTGCTACTATTGAAGTACAAATGGTAAATAATACATAAAAAATATTGAATGAAATAATCTCTCCTATGAGAAAAGAAAATTTTGTGTTAATATACAGAACCATGACAATGGGAGAAAAATTTGTTTTAAGAAA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.1024821549654007,
+        "calibrated_score": 0.03041103905487621,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.1024821549654007,
+        "calibrated_score": 0.03041103905487621,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr8",
+        "position": 18075559,
+        "reference": "T",
+        "alternate": "C"
+      },
+      "reference_sequence": "CGTTCGTTTATGAGCAATTATTACATACAGAAAAAACTTCACAAAGGTCAAAGGGAGTTTTGATCATCTGATGTTTACTCACGTTGGTCCTGAAGGAGGATAGGTTGATTTTCTGCAGTCCTCTGTCCACTGAAAAGCAAAGAAAATTAAGTTTCAGAAAATAACAAATGCTTGCCAACGGAATAAGCAATTTCAAAAGTA",
+      "alternate_sequence": "CGTTCGTTTATGAGCAATTATTACATACAGAAAAAACTTCACAAAGGTCAAAGGGAGTTTTGATCATCTGATGTTTACTCACGTTGGTCCTGAAGGAGGACAGGTTGATTTTCTGCAGTCCTCTGTCCACTGAAAAGCAAAGAAAATTAAGTTTCAGAAAATAACAAATGCTTGCCAACGGAATAAGCAATTTCAAAAGTA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.0925280824303627,
+        "calibrated_score": 0.027500259099558985,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.0925280824303627,
+        "calibrated_score": 0.027500259099558985,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr8",
+        "position": 18059424,
+        "reference": "T",
+        "alternate": "C"
+      },
+      "reference_sequence": "TGACCCTGCAAAGGTACCTCTTGGCTGGTGCGGTTCAGACACATCTTTGCAGGCGTTCTGCGATCATCAAGGAAGAAGGGATGTTTCCAACGGTCATAATTTGTTTGTACCACATACCATCTACCCTGCTTAGCATCGAGTCTAGATACAAAAGGAGAGATTCCCTCTTAGGCTACATGCCTTAAAACTCAAAGTATATCA",
+      "alternate_sequence": "TGACCCTGCAAAGGTACCTCTTGGCTGGTGCGGTTCAGACACATCTTTGCAGGCGTTCTGCGATCATCAAGGAAGAAGGGATGTTTCCAACGGTCATAATCTGTTTGTACCACATACCATCTACCCTGCTTAGCATCGAGTCTAGATACAAAAGGAGAGATTCCCTCTTAGGCTACATGCCTTAAAACTCAAAGTATATCA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.03397376462817192,
+        "calibrated_score": 0.010561986270581735,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.03397376462817192,
+        "calibrated_score": 0.010561986270581735,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr18",
+        "position": 57580104,
+        "reference": "C",
+        "alternate": "A"
+      },
+      "reference_sequence": "AGCTTGTGTCTATTGGTGTCTGCATCGATAAAGAGAAATTCTTATTTGTACCTGATGTTAGACTCATACCTCTTCTGCGGTTGAACTTGAGGTTTTGCACCCTGGGCATGCTGGGCTGTTTCTGTGGTGACGGCCGCTGCAGCTGCACCTGACTTCCACCTCCATGGCTGACAGACCCTCCAGCTGCTGGATGCCACTGTG",
+      "alternate_sequence": "AGCTTGTGTCTATTGGTGTCTGCATCGATAAAGAGAAATTCTTATTTGTACCTGATGTTAGACTCATACCTCTTCTGCGGTTGAACTTGAGGTTTTGCACACTGGGCATGCTGGGCTGTTTCTGTGGTGACGGCCGCTGCAGCTGCACCTGACTTCCACCTCCATGGCTGACAGACCCTCCAGCTGCTGGATGCCACTGTG"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.18555650115013123,
+        "calibrated_score": 0.05573292776781017,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.18555650115013123,
+        "calibrated_score": 0.05573292776781017,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr1",
+        "position": 23854472,
+        "reference": "T",
+        "alternate": "C"
+      },
+      "reference_sequence": "AGATTCTTCTGTAACATCAGACAATGCCATGTCACGACGATAGCCCCAGGAAAACTTGTCAATGCTGGTGCACATCTCCCACTTGTGATCTGGCAAGCTCTGTGGCTTGAATTTATCTTCACAGTTATAGTATCCTCCATGGTGACAGGAACAGTTCTGACCCCATCGGTCATTTACTACCACCTCATCCTAAGGAGGGAA",
+      "alternate_sequence": "AGATTCTTCTGTAACATCAGACAATGCCATGTCACGACGATAGCCCCAGGAAAACTTGTCAATGCTGGTGCACATCTCCCACTTGTGATCTGGCAAGCTCCGTGGCTTGAATTTATCTTCACAGTTATAGTATCCTCCATGGTGACAGGAACAGTTCTGACCCCATCGGTCATTTACTACCACCTCATCCTAAGGAGGGAA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.33292657136917114,
+        "calibrated_score": 0.10792084406635338,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.33292657136917114,
+        "calibrated_score": 0.10792084406635338,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr8",
+        "position": 85480760,
+        "reference": "A",
+        "alternate": "G"
+      },
+      "reference_sequence": "TGTCTTTTAGGTGTTGAAATTCCGTAAACTTAACTTCAATGGGGAGGGTGAACCCGAAGAACTGATGGTGGACAACTGGCGCCCAGCTCAGCCACTGAAGAACAGGCAAATCAAAGCTTCCTTCAAATAAGATGGTCCCATAGTCTGTATCCAAATAATGAATCTTCGGGTGTTTCCCTTTAGCTAAGCACAGATCTACCT",
+      "alternate_sequence": "TGTCTTTTAGGTGTTGAAATTCCGTAAACTTAACTTCAATGGGGAGGGTGAACCCGAAGAACTGATGGTGGACAACTGGCGCCCAGCTCAGCCACTGAAGGACAGGCAAATCAAAGCTTCCTTCAAATAAGATGGTCCCATAGTCTGTATCCAAATAATGAATCTTCGGGTGTTTCCCTTTAGCTAAGCACAGATCTACCT"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.2719801068305969,
+        "calibrated_score": 0.08492618281250365,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.2719801068305969,
+        "calibrated_score": 0.08492618281250365,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr10",
+        "position": 122454932,
+        "reference": "G",
+        "alternate": "T"
+      },
+      "reference_sequence": "CACTCTGCGAGAGTCTGTGCTGGACCCTGGAGTTGGTGGAGAAGGAGCCAGTGACAAGCAGAGGAGCAAACTGTCTTTATCACACTCCATGATCCCAGCTGCTAAAATCCACACTGAGCTCTGCTTACCAGCCTTCTTCTCTCCTGCTGGAACCCAGAGGAGGTTCCAGCAGCCTCAGCACCACCTGACACTGGTAAGAAA",
+      "alternate_sequence": "CACTCTGCGAGAGTCTGTGCTGGACCCTGGAGTTGGTGGAGAAGGAGCCAGTGACAAGCAGAGGAGCAAACTGTCTTTATCACACTCCATGATCCCAGCTTCTAAAATCCACACTGAGCTCTGCTTACCAGCCTTCTTCTCTCCTGCTGGAACCCAGAGGAGGTTCCAGCAGCCTCAGCACCACCTGACACTGGTAAGAAA"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.5108190774917603,
+        "calibrated_score": 0.19208951334269486,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.5108190774917603,
+        "calibrated_score": 0.19208951334269486,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr16",
+        "position": 53686524,
+        "reference": "C",
+        "alternate": "T"
+      },
+      "reference_sequence": "TTAACATACCTTTGATCTGTAGCTTGCTGTTCTCGAAGCTGAAGAAGAGATAACTCAATTTCATTTTCTTTTCTCCTCAACTGAGTTTTCAGGATCTCAGCCAAGTGCTCTAACTCCTCTATCTGGCCTCTTTGTGACTGAATAACGTTTTCTCTGAAATAAAGAGCCTCTGTAAGAACTTGTAGTTTGAGGAAAATTTTT",
+      "alternate_sequence": "TTAACATACCTTTGATCTGTAGCTTGCTGTTCTCGAAGCTGAAGAAGAGATAACTCAATTTCATTTTCTTTTCTCCTCAACTGAGTTTTCAGGATCTCAGTCAAGTGCTCTAACTCCTCTATCTGGCCTCTTTGTGACTGAATAACGTTTTCTCTGAAATAAAGAGCCTCTGTAAGAACTTGTAGTTTGAGGAAAATTTTT"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.6073530316352844,
+        "calibrated_score": 0.25409551351881626,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.6073530316352844,
+        "calibrated_score": 0.25409551351881626,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr5",
+        "position": 177409531,
+        "reference": "A",
+        "alternate": "G"
+      },
+      "reference_sequence": "AGAACAATCCTGGGACAATCCTGGTTCCCACAGCACTCACCGAAAGTGTTGACTCCAAGCTCACCAGCAGGAACCCCAGGAGCAGCAGAGCCCTCATGGCATCCGTCCGTTGGTCCAGCTGCCTATCCAGGAGTCCAGATCAATAGGACTGGCCAAAGGTCTTGGAAATAGAGATTGGTCAAGCTGCCCTCCTGAGCCTGG",
+      "alternate_sequence": "AGAACAATCCTGGGACAATCCTGGTTCCCACAGCACTCACCGAAAGTGTTGACTCCAAGCTCACCAGCAGGAACCCCAGGAGCAGCAGAGCCCTCATGGCGTCCGTCCGTTGGTCCAGCTGCCTATCCAGGAGTCCAGATCAATAGGACTGGCCAAAGGTCTTGGAAATAGAGATTGGTCAAGCTGCCCTCCTGAGCCTGG"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.18542343378067017,
+        "calibrated_score": 0.055690521643919334,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.18542343378067017,
+        "calibrated_score": 0.055690521643919334,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr22",
+        "position": 46335792,
+        "reference": "G",
+        "alternate": "T"
+      },
+      "reference_sequence": "CGGCCGGGGCGGGACTTCCGGCAAGGCGCGGAAGCGGCGGTAGCTGCAGCTGGCGAAGTTGGGCGACTGGCGGATGCAGGCCTTGCGGCACGTCGTGTGCGCCCTGTCCGGCGGCGTGGACAGCGCCGTGGCCGCGCTGCTGCTGAGGCGGAGAGGTGAGGCGTCCGAGGCTCCCGCCCCCCGCCGAGCGAATGTGTCCCC",
+      "alternate_sequence": "CGGCCGGGGCGGGACTTCCGGCAAGGCGCGGAAGCGGCGGTAGCTGCAGCTGGCGAAGTTGGGCGACTGGCGGATGCAGGCCTTGCGGCACGTCGTGTGCTCCCTGTCCGGCGGCGTGGACAGCGCCGTGGCCGCGCTGCTGCTGAGGCGGAGAGGTGAGGCGTCCGAGGCTCCCGCCCCCCGCCGAGCGAATGTGTCCCC"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.06007976457476616,
+        "calibrated_score": 0.018109320039744584,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.06007976457476616,
+        "calibrated_score": 0.018109320039744584,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr11",
+        "position": 124660768,
+        "reference": "T",
+        "alternate": "C"
+      },
+      "reference_sequence": "AGCCAGACATCTCCAAACAGGACGTCATGAACTCTCAGGGTGAAGTTTATTTTCTCCAAAGTCTGTTGTGCCATCACTTCGAAAGGTCCTCCAGGCTTCATAGGATCCAGTACCACCATCCACGTATCAGAGTGAGCTGAAATAGTAACAGGACTCCAAGGAATTAATCAATCAATTAAAGTGAAATCAAAGCCCAATTAT",
+      "alternate_sequence": "AGCCAGACATCTCCAAACAGGACGTCATGAACTCTCAGGGTGAAGTTTATTTTCTCCAAAGTCTGTTGTGCCATCACTTCGAAAGGTCCTCCAGGCTTCACAGGATCCAGTACCACCATCCACGTATCAGAGTGAGCTGAAATAGTAACAGGACTCCAAGGAATTAATCAATCAATTAAAGTGAAATCAAAGCCCAATTAT"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.554668128490448,
+        "calibrated_score": 0.21837391949223542,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.554668128490448,
+        "calibrated_score": 0.21837391949223542,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr10",
+        "position": 68885620,
+        "reference": "A",
+        "alternate": "C"
+      },
+      "reference_sequence": "ATGATGACTTCAGAGGTCACCTCTTCAGTCACCCTCAACAGAGCATGTTGCAAAATGATGGTAAATGCTGTCCCTTTATGGAAAGCATGTTGAGATATGAAGTGTATGGTGGAGAAAATGAGGTAATTCCTGAAGTCTTGAGGAAAAGTCATTCCCACTTTGACAAATTAGGGGAGACCAAACAGACTCCGCATAGTCTGC",
+      "alternate_sequence": "ATGATGACTTCAGAGGTCACCTCTTCAGTCACCCTCAACAGAGCATGTTGCAAAATGATGGTAAATGCTGTCCCTTTATGGAAAGCATGTTGAGATATGACGTGTATGGTGGAGAAAATGAGGTAATTCCTGAAGTCTTGAGGAAAAGTCATTCCCACTTTGACAAATTAGGGGAGACCAAACAGACTCCGCATAGTCTGC"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.15414521098136902,
+        "calibrated_score": 0.04590401949351855,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.15414521098136902,
+        "calibrated_score": 0.04590401949351855,
+        "classification": "Benign",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  },
+  {
+    "sequences": {
+      "genome_build": "GRCh38",
+      "variant": {
+        "chromosome": "chr20",
+        "position": 44626579,
+        "reference": "T",
+        "alternate": "C"
+      },
+      "reference_sequence": "CTCCACTTTGGAGTTGGCCAGCAGGTGCGGACTGTACCGCACCTCCACATACACCACGCCCTCTTTGGCCTTCATCTCTACAAACTCATAGGCGATCCTTTTGATAGCCTCCCGGCAGCCCCTGGGAAGGGAAGAAAGGGGTTGGGAACAACCTTCCCCAAGTCCCTTGGGAGCTCCAGGAGCAAATGACATCCCCAACCC",
+      "alternate_sequence": "CTCCACTTTGGAGTTGGCCAGCAGGTGCGGACTGTACCGCACCTCCACATACACCACGCCCTCTTTGGCCTTCATCTCTACAAACTCATAGGCGATCCTTCTGATAGCCTCCCGGCAGCCCCTGGGAAGGGAAGAAAGGGGTTGGGAACAACCTTCCCCAAGTCCCTTGGGAGCTCCAGGAGCAAATGACATCCCCAACCC"
+    },
+    "expected": {
+      "max_f1": {
+        "raw_score": 0.5753856897354126,
+        "calibrated_score": 0.23182999687960745,
+        "classification": "Benign",
+        "threshold": 0.31462579195497065,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      },
+      "recall_target": {
+        "raw_score": 0.5753856897354126,
+        "calibrated_score": 0.23182999687960745,
+        "classification": "Pathogenic",
+        "threshold": 0.19154041133813404,
+        "model_sha256": "c68a871e50cb7df58b4c0f4a95b51c81c4dda6b6ca6371482c23712ec681e6de",
+        "protocol_sha256": "c30ae29c1a5e1b57f96a82ad173b997c5c6566f4f827fbfe0677d1c38d6f27ea"
+      }
+    }
+  }
+]

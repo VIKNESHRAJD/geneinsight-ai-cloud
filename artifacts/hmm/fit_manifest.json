@@ -1,0 +1,497 @@
+{
+  "encoding_manifest_sha256": "27b65504da96f53f21d4dd5b8751ec3417b2050da0ca6cb855dac5031086c4c9",
+  "seed": 42,
+  "states": 4,
+  "window": 201,
+  "sample_per_class": 12000,
+  "max_iterations": 12,
+  "restarts": 2,
+  "smoothing": 1.0,
+  "em_batch_size": 1024,
+  "pool_target": 0.25,
+  "hmm_pool_rows": 269003,
+  "classifier_pool_rows": 806019,
+  "hmm_pool_class_counts": [
+    234366,
+    34637
+  ],
+  "classifier_pool_class_counts": [
+    701944,
+    104075
+  ],
+  "shared_training_groups": 0,
+  "models": {
+    "benign": {
+      "best_restart": 1,
+      "final_objective": -3322644.785788472,
+      "seconds": 3.5855807080006343,
+      "restarts": [
+        {
+          "seed": 42,
+          "history": [
+            {
+              "iteration": 0,
+              "log_likelihood": -3392973.521765048,
+              "objective": -3393035.5821196395,
+              "log_likelihood_per_base": -1.406705440201098
+            },
+            {
+              "iteration": 1,
+              "log_likelihood": -3342898.5538304634,
+              "objective": -3342960.2088992763,
+              "log_likelihood_per_base": -1.3859446740590644
+            },
+            {
+              "iteration": 2,
+              "log_likelihood": -3340167.969934318,
+              "objective": -3340229.49116769,
+              "log_likelihood_per_base": -1.3848125911833824
+            },
+            {
+              "iteration": 3,
+              "log_likelihood": -3338010.8611412575,
+              "objective": -3338072.304291333,
+              "log_likelihood_per_base": -1.3839182674714998
+            },
+            {
+              "iteration": 4,
+              "log_likelihood": -3336210.364593569,
+              "objective": -3336271.7679017214,
+              "log_likelihood_per_base": -1.3831717929492409
+            },
+            {
+              "iteration": 5,
+              "log_likelihood": -3334643.9617358292,
+              "objective": -3334705.3519984763,
+              "log_likelihood_per_base": -1.3825223721956175
+            },
+            {
+              "iteration": 6,
+              "log_likelihood": -3333240.3580360743,
+              "objective": -3333301.754053937,
+              "log_likelihood_per_base": -1.3819404469469627
+            },
+            {
+              "iteration": 7,
+              "log_likelihood": -3331957.403484561,
+              "objective": -3332018.8181389547,
+              "log_likelihood_per_base": -1.3814085420748594
+            },
+            {
+              "iteration": 8,
+              "log_likelihood": -3330769.749582041,
+              "objective": -3330831.1911833407,
+              "log_likelihood_per_base": -1.3809161482512609
+            },
+            {
+              "iteration": 9,
+              "log_likelihood": -3329661.3728612103,
+              "objective": -3329722.8461270663,
+              "log_likelihood_per_base": -1.3804566222475996
+            },
+            {
+              "iteration": 10,
+              "log_likelihood": -3328620.7828928037,
+              "objective": -3328682.2897590944,
+              "log_likelihood_per_base": -1.3800252002043132
+            },
+            {
+              "iteration": 11,
+              "log_likelihood": -3327637.9250719463,
+              "objective": -3327699.465445447,
+              "log_likelihood_per_base": -1.3796177135455832
+            },
+            {
+              "iteration": 12,
+              "log_likelihood": -3326702.3028223533,
+              "objective": -3326763.875321366,
+              "log_likelihood_per_base": -1.3792298104570286
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "history": [
+            {
+              "iteration": 0,
+              "log_likelihood": -3747258.6651806952,
+              "objective": -3747328.4984430326,
+              "log_likelihood_per_base": -1.5535898280185303
+            },
+            {
+              "iteration": 1,
+              "log_likelihood": -3344382.1560085434,
+              "objective": -3344447.2260802398,
+              "log_likelihood_per_base": -1.3865597661726963
+            },
+            {
+              "iteration": 2,
+              "log_likelihood": -3339773.816679436,
+              "objective": -3339838.028643294,
+              "log_likelihood_per_base": -1.3846491777277927
+            },
+            {
+              "iteration": 3,
+              "log_likelihood": -3336966.854236388,
+              "objective": -3337030.8861033665,
+              "log_likelihood_per_base": -1.3834854287878888
+            },
+            {
+              "iteration": 4,
+              "log_likelihood": -3334927.9778190404,
+              "objective": -3334992.039056677,
+              "log_likelihood_per_base": -1.3826401234738974
+            },
+            {
+              "iteration": 5,
+              "log_likelihood": -3333259.1747935987,
+              "objective": -3333323.3469524584,
+              "log_likelihood_per_base": -1.3819482482560526
+            },
+            {
+              "iteration": 6,
+              "log_likelihood": -3331766.2968897135,
+              "objective": -3331830.621936973,
+              "log_likelihood_per_base": -1.3813293104849558
+            },
+            {
+              "iteration": 7,
+              "log_likelihood": -3330336.755637807,
+              "objective": -3330401.2612379026,
+              "log_likelihood_per_base": -1.380736631690633
+            },
+            {
+              "iteration": 8,
+              "log_likelihood": -3328900.474139746,
+              "objective": -3328965.182005071,
+              "log_likelihood_per_base": -1.3801411584327303
+            },
+            {
+              "iteration": 9,
+              "log_likelihood": -3327415.4916671976,
+              "objective": -3327480.420622392,
+              "log_likelihood_per_base": -1.3795254940577104
+            },
+            {
+              "iteration": 10,
+              "log_likelihood": -3325862.575487856,
+              "objective": -3325927.7425093213,
+              "log_likelihood_per_base": -1.37888166479596
+            },
+            {
+              "iteration": 11,
+              "log_likelihood": -3324243.376380666,
+              "objective": -3324308.796635081,
+              "log_likelihood_per_base": -1.3782103550500275
+            },
+            {
+              "iteration": 12,
+              "log_likelihood": -3322579.0995013434,
+              "objective": -3322644.785788472,
+              "log_likelihood_per_base": -1.3775203563438405
+            }
+          ]
+        }
+      ],
+      "pi": [
+        0.1923690386035147,
+        0.2485704831782882,
+        0.30569375529363446,
+        0.25336672292456247
+      ],
+      "A": [
+        [
+          0.49513408079084326,
+          0.11405549635488384,
+          0.3510076696145535,
+          0.03980275323971928
+        ],
+        [
+          0.14637834655283466,
+          0.059946300810765754,
+          0.13303282794988222,
+          0.6606425246865173
+        ],
+        [
+          0.220218426509991,
+          0.4022975988428312,
+          0.3751942295518528,
+          0.002289745095325032
+        ],
+        [
+          0.037461840458985624,
+          0.22045623923095095,
+          0.38319904916167824,
+          0.35888287114838513
+        ]
+      ],
+      "B": [
+        [
+          0.36572426953779,
+          0.12203568234524828,
+          0.436553568835416,
+          0.07568647928154551
+        ],
+        [
+          0.27013430763924384,
+          0.013151622878414657,
+          0.2574321404881334,
+          0.45928192899420817
+        ],
+        [
+          0.31128347439647397,
+          0.20262394324920818,
+          0.12022450513527987,
+          0.36586807721903797
+        ],
+        [
+          0.013814460411964246,
+          0.6758336259374037,
+          0.27590725812560984,
+          0.03444465552502223
+        ]
+      ]
+    },
+    "pathogenic": {
+      "best_restart": 1,
+      "final_objective": -3323106.2318317494,
+      "seconds": 3.581147000000783,
+      "restarts": [
+        {
+          "seed": 142,
+          "history": [
+            {
+              "iteration": 0,
+              "log_likelihood": -3454797.7354312665,
+              "objective": -3454863.6196398847,
+              "log_likelihood_per_base": -1.4323373695817854
+            },
+            {
+              "iteration": 1,
+              "log_likelihood": -3335202.1827731617,
+              "objective": -3335265.0956395436,
+              "log_likelihood_per_base": -1.3827538071198846
+            },
+            {
+              "iteration": 2,
+              "log_likelihood": -3331968.0513703846,
+              "objective": -3332029.9921922847,
+              "log_likelihood_per_base": -1.3814129566212208
+            },
+            {
+              "iteration": 3,
+              "log_likelihood": -3330045.866723159,
+              "objective": -3330107.399880331,
+              "log_likelihood_per_base": -1.3806160309797508
+            },
+            {
+              "iteration": 4,
+              "log_likelihood": -3328752.778730508,
+              "objective": -3328814.1064195833,
+              "log_likelihood_per_base": -1.380079924846811
+            },
+            {
+              "iteration": 5,
+              "log_likelihood": -3327805.8510659663,
+              "objective": -3327867.056873482,
+              "log_likelihood_per_base": -1.3796873346044636
+            },
+            {
+              "iteration": 6,
+              "log_likelihood": -3327071.474435757,
+              "objective": -3327132.5986835714,
+              "log_likelihood_per_base": -1.3793828666814913
+            },
+            {
+              "iteration": 7,
+              "log_likelihood": -3326477.6079226495,
+              "objective": -3326538.6729488918,
+              "log_likelihood_per_base": -1.3791366533675993
+            },
+            {
+              "iteration": 8,
+              "log_likelihood": -3325981.3265314577,
+              "objective": -3326042.3462808994,
+              "log_likelihood_per_base": -1.3789308982302892
+            },
+            {
+              "iteration": 9,
+              "log_likelihood": -3325555.0875672214,
+              "objective": -3325616.071664501,
+              "log_likelihood_per_base": -1.3787541822418
+            },
+            {
+              "iteration": 10,
+              "log_likelihood": -3325180.193886667,
+              "objective": -3325241.1495525837,
+              "log_likelihood_per_base": -1.3785987536843562
+            },
+            {
+              "iteration": 11,
+              "log_likelihood": -3324843.372918071,
+              "objective": -3324904.305957935,
+              "log_likelihood_per_base": -1.378459109833363
+            },
+            {
+              "iteration": 12,
+              "log_likelihood": -3324534.8435969534,
+              "objective": -3324595.758953055,
+              "log_likelihood_per_base": -1.378331195521125
+            }
+          ]
+        },
+        {
+          "seed": 143,
+          "history": [
+            {
+              "iteration": 0,
+              "log_likelihood": -3491009.0490786396,
+              "objective": -3491072.9611886884,
+              "log_likelihood_per_base": -1.4473503520226532
+            },
+            {
+              "iteration": 1,
+              "log_likelihood": -3336479.0708010294,
+              "objective": -3336542.027563815,
+              "log_likelihood_per_base": -1.3832831968495147
+            },
+            {
+              "iteration": 2,
+              "log_likelihood": -3334476.1746517983,
+              "objective": -3334539.0220078756,
+              "log_likelihood_per_base": -1.3824528087279429
+            },
+            {
+              "iteration": 3,
+              "log_likelihood": -3332737.0190531225,
+              "objective": -3332799.804532481,
+              "log_likelihood_per_base": -1.3817317657765849
+            },
+            {
+              "iteration": 4,
+              "log_likelihood": -3331193.7109518293,
+              "objective": -3331256.4747193563,
+              "log_likelihood_per_base": -1.381091919963445
+            },
+            {
+              "iteration": 5,
+              "log_likelihood": -3329805.5132767768,
+              "objective": -3329868.2895728704,
+              "log_likelihood_per_base": -1.380516381955546
+            },
+            {
+              "iteration": 6,
+              "log_likelihood": -3328547.577180499,
+              "objective": -3328610.3947083186,
+              "log_likelihood_per_base": -1.3799948495773213
+            },
+            {
+              "iteration": 7,
+              "log_likelihood": -3327404.0093501396,
+              "objective": -3327466.8912177375,
+              "log_likelihood_per_base": -1.3795207335614177
+            },
+            {
+              "iteration": 8,
+              "log_likelihood": -3326363.468718213,
+              "objective": -3326426.4323647195,
+              "log_likelihood_per_base": -1.379089331972725
+            },
+            {
+              "iteration": 9,
+              "log_likelihood": -3325416.45097192,
+              "objective": -3325479.508330051,
+              "log_likelihood_per_base": -1.3786967043830514
+            },
+            {
+              "iteration": 10,
+              "log_likelihood": -3324553.7772913678,
+              "objective": -3324616.935271306,
+              "log_likelihood_per_base": -1.3783390453115123
+            },
+            {
+              "iteration": 11,
+              "log_likelihood": -3323765.921812779,
+              "objective": -3323829.183064335,
+              "log_likelihood_per_base": -1.378012405395016
+            },
+            {
+              "iteration": 12,
+              "log_likelihood": -3323042.867990698,
+              "objective": -3323106.2318317494,
+              "log_likelihood_per_base": -1.3777126318369395
+            }
+          ]
+        }
+      ],
+      "pi": [
+        0.2874063145072694,
+        0.22577230226157655,
+        0.3217750262787091,
+        0.16504635695244507
+      ],
+      "A": [
+        [
+          0.4195133528354601,
+          0.47771348633349947,
+          0.07202436964133614,
+          0.030748791189704344
+        ],
+        [
+          0.17401759316870313,
+          0.025304824717713365,
+          0.36874055475488204,
+          0.43193702735870154
+        ],
+        [
+          0.1377737131717821,
+          0.0858604102016685,
+          0.6879314418658427,
+          0.08843443476070668
+        ],
+        [
+          0.486692166220903,
+          0.1967581079145589,
+          0.06593692765919215,
+          0.25061279820534604
+        ]
+      ],
+      "B": [
+        [
+          0.5539322146918223,
+          0.04530173841310498,
+          0.19116587441880872,
+          0.20960017247626406
+        ],
+        [
+          0.0034545772917480696,
+          0.15461255595529508,
+          0.5523958285554459,
+          0.2895370381975111
+        ],
+        [
+          0.25514459020400804,
+          0.43288987563787507,
+          0.04311454622791389,
+          0.26885098793020307
+        ],
+        [
+          0.08039257064543474,
+          0.28978252248370867,
+          0.36342302354214834,
+          0.26640188332870823
+        ]
+      ]
+    }
+  },
+  "files": {
+    "benign_fit_indices.npy": "5ab525eb6c7127120378775ac680002863033f171596dd44ce87948aef36ff7d",
+    "benign_hmm.npz": "fba51d839538aea27262cbb52ce953cfad2248f003e2afbddf3f52c0e47a2846",
+    "classifier_indices.npy": "fb82134fb12c91835a259fc89c9e80ac0cc7b06eeb869057af025a80a54b30d5",
+    "hmm_pool_indices.npy": "302a0c751cc17ae9c7aba66defc374b109008363fdfcaba51628b33f6518eb82",
+    "pathogenic_fit_indices.npy": "5affa3b302c30407f12f1c1059c08cc5ea2d88f3112c8d11cd5d9d8cc397cf63",
+    "pathogenic_hmm.npz": "c70dd6be05c51f3f89bf03613ce9b32670f3b0a2a0486dcbf71c96500646fab5"
+  },
+  "python": "3.15.2",
+  "numpy": "2.5.5"
+}
